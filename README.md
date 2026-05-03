@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Spotify_logo_without_text.svg/168px-Spotify_logo_without_text.svg.png" width="80px" />
+
 
 # 🎵 Spotify Popularity Prediction
 
@@ -186,9 +186,7 @@ predict({
 
 ---
 
-## 📄 License
 
-This project is licensed under the **MIT License**.
 
 ---
 
